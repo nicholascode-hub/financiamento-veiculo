@@ -1,6 +1,6 @@
-# 🚗 [translate:Simulador de Financiamento Veicular FIPE (Tabela Price)]
+# 🚗 Simulador de Financiamento Veicular FIPE (Tabela Price)
 
-Este projeto é uma aplicação desktop desenvolvida em Python que integra dados de veículos da API oficial da Tabela FIPE ([translate:Fundação Instituto de Pesquisas Econômicas]) com um poderoso simulador de financiamento veicular baseado no sistema de amortização [translate:Tabela Price].
+Este projeto é uma aplicação desktop desenvolvida em Python que integra dados de veículos da API oficial da Tabela FIPE (Fundação Instituto de Pesquisas Econômicas) com um poderoso simulador de financiamento veicular baseado no sistema de amortização [Tabela  Price].
 
 É uma ferramenta ideal para quem deseja consultar o preço médio de mercado de um veículo e simular as condições de um empréstimo ou financiamento, calculando o valor das parcelas e o custo total da operação.
 
@@ -8,8 +8,8 @@ Este projeto é uma aplicação desktop desenvolvida em Python que integra dados
 
 - Consulta à API FIPE: Permite a busca em tempo real por marcas, modelos e anos, recuperando o valor FIPE atualizado do veículo.
 - Interface Gráfica Intuitiva: Desenvolvido com ttkbootstrap (uma extensão do Tkinter), oferecendo uma experiência moderna e amigável.
-- Simulação Financeira ([translate:Tabela Price]): Calcula o valor da parcela mensal com base no valor de entrada, taxa de juros e prazo (em meses).
-- Multithreading: As consultas à API FIPE são executadas em uma thread separada ([translate:threading]), garantindo que a interface gráfica não trave enquanto os dados estão sendo carregados.
+- Simulação Financeira (Tabela Price): Calcula o valor da parcela mensal com base no valor de entrada, taxa de juros e prazo (em meses).
+- Multithreading: As consultas à API FIPE são executadas em uma thread separada (threading), garantindo que a interface gráfica não trave enquanto os dados estão sendo carregados.
 - Detalhamento da Simulação: Exibe o valor total financiado, o custo efetivo total (juros + principal) e a taxa de juros aplicada.
 
 ## ⚙️ Tecnologias Utilizadas
@@ -75,4 +75,4 @@ text
 
 ## 👤 Autor
 
-Nicholas Souza [(https://www.linkedin.com/in/nicholas-souza-897984218)]
+Nicholas Souza https://www.linkedin.com/in/nicholas-souza-897984218
