@@ -32,10 +32,10 @@ Certifique-se de ter o Python 3.x instalado.
 
 ### 1. Clonar o Repositório
 
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
-cd SEU-REPOSITORIO
+git clone https://github.com/nicholascode-hub/financiamento-veiculo.git
+cd financiamento-veiculo
 
-text
+
 
 ### 2. Instalar Dependências
 
@@ -48,11 +48,9 @@ pip install ttkbootstrap requests
 
 Inicie a aplicação com o comando:
 
-python seu_arquivo_principal.py
+python main.py
 
-text
 
-*(Se necessário, substitua seu_arquivo_principal.py pelo nome exato do arquivo que contém o código principal da interface.)*
 
 ## 📝 Como Usar
 
